@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="HTML Tag Showcase">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Tag Demo Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+    header, footer { background: #f0f0f0; padding: 10px; }
+    nav a { margin: 0 10px; }
+    table, th, td { border: 1px solid #333; border-collapse: collapse; padding: 8px; }
+    figure { text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My HTML Demo Page</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#list">Lists</a>
+      <a href="#form">Form</a>
+      <a href="#media">Media</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! My name is <strong>Ash</strong>. I love <em>building web pages</em>, exploring new <mark>tech tools</mark>, and <u>traveling the world</u>.</p>
+      <p>Here's a famous quote:</p>
+      <blockquote cite="https://example.com">
+        "Code is like humor. When you have to explain it, it’s bad."
+      </blockquote>
+      <p>Here’s some <code>inline code</code> and a preformatted block:</p>
+      <pre>
+function greet() {
+  console.log("Hello, world!");
+}
+      </pre>
+      <data-value value="42">The answer to life, the universe, and everything is 42.</data-value>
+    </section>
+
+    <section id="list">
+      <h2>Lists and Tables</h2>
+      <ul><li>Apple</li><li>Mango</li><li>Banana</li></ul>
+      <ol><li>Boil water</li><li>Add tea leaves</li><li>Simmer for 2 mins</li><li>Pour into cup</li><li>Add sugar/milk</li></ol>
+      <dl><dt>HTML</dt><dd>HyperText Markup Language</dd><dt>CSS</dt><dd>Cascading Style Sheets</dd></dl>
+      <table>
+        <caption>Top 3 Languages</caption>
+        <thead><tr><th>Language</th><th>Type</th></tr></thead>
+        <tbody>
+          <tr><td>Python</td><td>Backend / Scripting</td></tr>
+          <tr><td>JavaScript</td><td>Frontend / Full Stack</td></tr>
+          <tr><td>HTML</td><td>Markup</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="media">
+      <h2>Images, Videos & Links</h2>
+      <figure>
+        <img src="sample.jpg" alt="Sample Image" width="300">
+        <figcaption>This is a sample image</figcaption>
+      </figure>
+      <video width="320" height="240" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <p><a href="https://google.com" target="_blank">Google (new tab)</a></p>
+      <p><a href="sample.pdf" download>Download Sample PDF</a></p>
+      <iframe width="300" height="200" src="https://www.wikipedia.org"></iframe>
+    </section>
+
+    <section id="form">
+      <h2>Contact Form</h2>
+      <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="msg">Message:</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="40"></textarea><br><br>
+        <label for="lang">Favorite Language:</label>
+        <select id="lang" name="lang">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <aside>
+      <h3>Did You Know?</h3>
+      <p>You can style everything on this page using CSS!</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ash’s Web Sandbox. All rights reserved.</p>
+  </footer>
+</body>
+</html>
