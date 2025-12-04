@@ -1,0 +1,13 @@
+h1{
+    color: #a95f5f;
+    border:double cadetblue;
+    border-width:15px 5px;
+    margin:5px;
+    background-color: beige;
+    padding:20px;
+}
+body{
+    background-image: url("https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}

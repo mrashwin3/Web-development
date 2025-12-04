@@ -1,0 +1,36 @@
+h1{
+    color: aquamarine;
+    text-align: center;
+    background-color: black;
+    border-style: dashed;
+    border-color: pink;
+    border-width: 5px;
+    border-bottom: solid burlywood;
+    border-top: double green;
+    border-radius: 20px;
+
+}
+h1.sample{
+    color: #eccfcf;
+}
+h2{
+    color: blue;
+    border-style: dotted;
+    border-color: red;
+    border-width: 2px;
+}
+body{
+    background-image: url("https://images.pexels.com/photos/346529/pexels-photo-346529.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+div{
+    background-color: aqua;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    display: flex;
+    flex-direction: vertical;
+}
